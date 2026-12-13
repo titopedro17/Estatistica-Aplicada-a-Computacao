@@ -1,0 +1,15 @@
+# Arquivos CSV grandes (> 100 MB, limite do GitHub)
+Projeto_Estatistica/*.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
